@@ -72,6 +72,7 @@ const rutas = {
             {
                 nombre: "Infra hasta Nissan",
                 km: "Cárdenas, Tabasco",
+                foto:"fotos/Desinger(6).png",
                 mapa: "https://www.google.com/maps/search/?api=1&query=Infra+Nissan+Cardenas+Tabasco"
             }
         ]
